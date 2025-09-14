@@ -1,0 +1,16 @@
+.language-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    max-width: 100%;
+    margin-right: 0;
+    padding-top: 20px;
+    margin-bottom: 35px;
+}
+
+.language {
+    font-weight: 800;
+    border-radius: 3px;
+    padding: 4.5px;
+}
